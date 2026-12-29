@@ -21,7 +21,7 @@ This repo holds a dated fingerprint of that record, added every day. If we chang
 | `sha256` | The fingerprint. |
 | `late` | `true` if the line was published after its own day. GitHub's date then does not show that the record existed that day. |
 
-A job adds each line in its own commit. Lines are only ever added, so any commit that edits or removes one is a sign that something is wrong.
+A job adds the lines, normally one a day. After a missed day it adds several in one commit. Lines are only ever added, so any commit that edits or removes one is a sign that something is wrong.
 
 ## How to check it
 
